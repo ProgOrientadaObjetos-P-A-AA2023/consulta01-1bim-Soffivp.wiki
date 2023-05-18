@@ -15,9 +15,9 @@ Un constructor es un método dentro de la clase, que se llama si se crea un nuev
 Hay dos tipos de constructores en Python.
 
 el Constructor predeterminado, que no tiene argumentos.
-imagen
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-Soffivp/blob/main/imagenes/Captura%20de%20pantalla%202023-05-18%20175951.png)
 Y el constructor parametrizado, toma uno o más argumentos.
-imagen
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-Soffivp/blob/main/imagenes/Captura%20de%20pantalla%202023-05-18%20180023.png)
 
 # Bibliografía
 * https://lenguajes.com.mx/constructores-en-python-python/
