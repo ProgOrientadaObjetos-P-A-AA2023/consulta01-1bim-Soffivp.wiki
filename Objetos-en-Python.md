@@ -22,6 +22,7 @@ Para acceder a los atributos y métodos de un objeto se pone el nombre del objet
 
 objeto.atributo: Accede al atributo atributo del objeto objeto.
 objeto.método(parámetros): Ejecuta el método método del objeto objeto con los parámetros que se le pasen.
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-Soffivp/blob/main/imagenes/Captura%20de%20pantalla%202023-05-18%20175811.png)
    
 
 ### Bibliografia
