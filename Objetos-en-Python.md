@@ -11,6 +11,7 @@ A la acción de crear objetos, se la denomina instanciar una clase y dicha insta
 * números decimales (float)
 * listas (list)
 * clases (MyClase)
+![](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-Soffivp/blob/main/imagenes/Captura%20de%20pantalla%202023-05-17%20232102.png)
 ### Atributos y Métodos de un objeto
 ***
 Para conocer y usar cada uno de los métodos tenemos sentencias especiales que pueden ser usadas en el entorno de Python como los que mencionamos a continuación 
