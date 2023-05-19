@@ -6,16 +6,14 @@ Estas clases nos permiten además crear instancias de estas entidades a través 
     Python es un lenguaje de programación orientado a objetos, y sus clases contienen todas las características y funciones de la misma. 
 Para crear una clase vamos a emplear la palabra reservada class seguido de un nombre preferentemente su primera letra en mayúscula y el resto en minúscula, y sin guiones bajos.
 ![Creación de una clase](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-Soffivp/blob/main/imagenes/classpython.png)
-`Como puedes ver, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase (identificador). Ten en cuenta que el nombre de la clase sigue las mismas reglas que los nombres de variables en Python, es decir, sólo pueden comenzar con una letra o un subrayado _, y sólo pueden contener letras, números o guiones bajos.`
+    
+   Como puedes ver, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase (identificador). Ten en cuenta que el nombre de la clase sigue las mismas reglas que los nombres de variables en Python, es decir, sólo pueden comenzar con una letra o un subrayado _, y sólo pueden contener letras, números o guiones bajos.
 
 ***
 ### _Métodos_
-`En informática un método es definido como una porción o bloque de código reutilizable que se encarga de realizar una determinada tarea las veces que se lo llame o las veces que sea necesario para el buen funcionamiento del código, que son llamados y asignados a un objeto de la clase principal a la que se le asignan estos métodos o funciones.`
-`Ahora vamos a conocer acerca de los funciones de una clase, o como Python los llama **métodos**, estos métodos personalizados tienen una sintaxis que se debe seguir para su correcto funcionamiento.`
+En informática un método es definido como una porción o bloque de código reutilizable que se encarga de realizar una determinada tarea las veces que se lo llame o las veces que sea necesario para el buen funcionamiento del código, que son llamados y asignados a un objeto de la clase principal a la que se le asignan estos métodos o funciones.
 
-`Para programar estos métodos se usa la palabra reservada def de manera que igualemos el mismo formato que las funciones, una de las diferencias que podemos encontrar es que los métodos necesitan tener un argumento convenientemente llamado self, que se refiere al objeto del método que está siendo llamado, como vemos en el ejemplo. `
-IMAGEN
-
+    Ahora vamos a conocer acerca de los funciones de una clase, o como Python los llama **métodos**, estos métodos personalizados tienen una sintaxis que se debe seguir para su correcto funcionamiento. Para programar estos métodos se usa la palabra reservada def de manera que igualemos el mismo formato que las funciones, una de las diferencias que podemos encontrar es que los métodos necesitan tener un argumento convenientemente llamado self, que se refiere al objeto del método que está siendo llamado, como vemos en el ejemplo. 
 
 ### Bibliografía
 * https://tutorial.recursospython.com/clases/
